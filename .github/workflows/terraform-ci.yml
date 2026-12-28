@@ -74,7 +74,7 @@ jobs:
 
       - name: Checkov Security Scan
         id: checkov
-        uses: bridgecrewio/checkov-action@99bb2caf247dfd9f03cf984373bc6043d4e32ebf
+        uses: bridgecrewio/checkov-action@13f0728da4f4b0f911cd01a766dd929ba15d6604
         with:
           directory: environments
           framework: terraform
